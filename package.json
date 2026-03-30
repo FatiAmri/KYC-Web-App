@@ -1,0 +1,11 @@
+{
+  "name": "kyc_project",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "concurrently \"npm run dev --prefix front_end\" \"npm run start --prefix back_end\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
